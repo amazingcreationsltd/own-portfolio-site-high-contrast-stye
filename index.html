@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>debanga_dutta --portfolio</title>
+    <meta name="description" content="CLI Portfolio of Debanga Dutta">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        terminal: {
+                            bg: "#0C0A09",
+                            accent: "#992e0f",
+                            text: "#E0E0E0",
+                            dim: "#666666",
+                            border: "#333333"
+                        }
+                    },
+                    fontFamily: {
+                        mono: ["'JetBrains Mono'", "monospace"],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body
+    class="bg-terminal-bg text-terminal-text font-mono selection:bg-terminal-accent selection:text-terminal-bg p-4 md:p-8 lg:p-12 pb-24">
+    
+
+    <main class="max-w-4xl mx-auto space-y-12">
+
+        <header class="space-y-6 pb-6 border-b border-terminal-border">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
+
+                <pre class="ascii-art hidden md:block font-bold">
+______     _                                  _            
+|  _  \   | |                                | |           
+| | | |___| |__   __ _ _ __   __ _  __ _   __| | _____   __
+| | | / _ \ '_ \ / _` | '_ \ / _` |/ _` | / _` |/ _ \ \ / /
+| |/ /  __/ |_) | (_| | | | | (_| | (_| || (_| |  __/\ V / 
+|___/ \___|_.__/ \__,_|_| |_|\__, |\__,_(_)__,_|\___| \_/  
+                              __/ |                        
+                             |___/                           
+                </pre>
+
+                <h1 class="md:hidden text-4xl font-bold text-terminal-accent">Debanga.dev</h1>
+
+                <div id="system-status"
+                    class="text-[10px] md:text-xs text-terminal-dim text-left md:text-right leading-relaxed font-bold whitespace-nowrap min-h-[80px]">
+                    [SYSTEM STATUS: INITIALIZING...]<br>
+                    [VER: 2.0.24-STABLE]<br>
+                    [LOC: SEARCHING...]<br>
+                    [UPLINK: PENDING...]
+                </div>
+            </div>
+
+            <div class="mt-8">
+                <h1 class="text-xl md:text-2xl font-bold cli-prompt mb-2">whoami</h1>
+                <div class="pl-4 border-l-2 border-terminal-accent/50 space-y-2">
+                    <p class="text-xl text-terminal-accent font-bold">Debanga Dutta</p>
+                    <p class="text-terminal-dim text-sm md:text-base">Software Developer // B.Tech CSE Student (2027)
+                    </p>
+                    <p class="pt-2 text-sm md:text-base leading-relaxed text-gray-400 max-w-2xl">
+                        Passionate Computer Science student with expertise in web technologies, AI/ML, and software
+                        development. Building solutions that bridge creativity and functionality.
+                    </p>
+                </div>
+            </div>
+        </header>
+
+  <section class="border-b border-terminal-border pb-6">
+    <h2 class="text-lg font-bold cli-prompt mb-6">cat education.log</h2>
+    <div class="space-y-6 pl-2">
+        <div class="relative pl-6">
+            <div class="absolute left-0 top-1.5 w-2 h-2 bg-terminal-accent"></div>
+            <h3 class="font-bold text-terminal-accent text-lg">B.Tech in Computer Science and Engineering</h3>
+            <p class="text-sm text-terminal-dim font-bold">The Assam Kaziranga University (2023 - 2027)</p>
+            <p class="text-xs text-gray-400 mt-1">Focus: Web Tech, AI/ML, and Software Development</p>
+        </div>
+        <div class="relative pl-6 ">
+            <div class="absolute left-0 top-1.5 w-2 h-2 bg-terminal-accent"></div>
+            <h3 class="font-bold text-terminal-accent text-lg">Higher Secondary</h3>
+            <p class="text-sm text-terminal-dim font-bold">Matrix Senior Secondary School, Nagaon (2020 - 2022)</p>
+        </div>
+    </div>
+</section>
+
+<section class="border-b border-terminal-border pb-6">
+    <h2 class="text-lg font-bold cli-prompt mb-6">cat experience.log</h2>
+
+    <div class="space-y-8 pl-2">
+        <!-- Network Intern -->
+        <div class="relative pl-6">
+            <div class="absolute left-0 top-2 w-2 h-2 bg-terminal-accent"></div>
+
+            <p class="text-xs text-terminal-accent font-bold">Dec 2025 – Jan 2026</p>
+            <h3 class="font-bold text-terminal-accent text-lg">
+                Network Intern
+            </h3>
+            <p class="text-sm text-terminal-dim font-bold">
+                Assam Electronics Development Corp (AMTRON)
+            </p>
+            <p class="text-xs text-gray-400 mt-1 max-w-xl">
+                Industrial training in enterprise IT infrastructure. Managed LAN/WAN,
+                routing, switching, and observed data center cooling and power systems.
+            </p>
+        </div>
+
+        <!-- NLP Intern -->
+        <div class="relative pl-6">
+            <div class="absolute left-0 top-2 w-2 h-2 bg-terminal-accent"></div>
+
+            <p class="text-xs text-terminal-accent font-bold">July 2025</p>
+            <h3 class="font-bold text-terminal-accent text-lg">
+                NLP & GenAI Intern
+            </h3>
+            <p class="text-sm text-terminal-dim font-bold">
+                Gauhati University (Dept of IT)
+            </p>
+            <p class="text-xs text-gray-400 mt-1 max-w-xl">
+                Implemented NLP models (Word2Vec, NER) and worked with
+                Transformers / LLMs. Focused on text preprocessing and ML workflows.
+            </p>
+        </div>
+
+        <!-- Python Trainee -->
+        <div class="relative pl-6 ">
+            <div class="absolute  left-0 top-2 w-2 h-2 bg-terminal-accent"></div>
+
+            <p class="text-xs text-terminal-accent font-bold">June 2025</p>
+            <h3 class="font-bold text-terminal-accent text-md">
+                Python Trainee
+            </h3>
+            <p class="text-sm text-terminal-dim font-bold">
+                NIELIT Jorhat EC
+            </p>
+            <p class="text-xs text-gray-400 mt-1 max-w-xl">
+                60-hour intensive Python training covering Python fundamentals,
+                NumPy, and Pandas for data analysis.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<section>
+    <h2 class="text-lg font-bold cli-prompt mb-4">ls /mnt/certifications</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-[11px]">
+        <div class="cli-box p-3 border-dashed">
+            <span class="text-terminal-accent font-bold">IBM:</span> Big Data 101, Cloud Essentials V3, Data Viz with Python
+        </div>
+        <div class="cli-box p-3 border-dashed">
+            <span class="text-terminal-accent font-bold">INFOSYS:</span> IoT (101, 201), Cloud Computing Essentials
+        </div>
+        <div class="cli-box p-3 border-dashed">
+            <span class="text-terminal-accent font-bold">CISCO:</span> Cloud Networking
+        </div>
+        <div class="cli-box p-3 border-dashed">
+            <span class="text-terminal-accent font-bold">MICROSOFT:</span> Generative AI, Cybersecurity
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="text-lg font-bold cli-prompt mb-4">find ./projects -type f</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <a href="#" class="cli-box block p-4 group">
+            <h4 class="font-bold text-terminal-accent mb-1">Animated-Button-GSAP</h4>
+            <p class="text-[10px] text-terminal-dim uppercase">GSAP-based UI Library</p>
+        </a>
+        <a href="#" class="cli-box block p-4 group">
+            <h4 class="font-bold text-terminal-accent mb-1">Variable Font Animator</h4>
+            <p class="text-[10px] text-terminal-dim uppercase">Advanced Typography Technique</p>
+        </a>
+        <a href="#" class="cli-box block p-4 group">
+            <h4 class="font-bold text-terminal-accent mb-1">VisionChat AI</h4>
+            <p class="text-[10px] text-terminal-dim uppercase">Image Recognition & TTS</p>
+        </a>
+        <a href="#" class="cli-box block p-4 group">
+            <h4 class="font-bold text-terminal-accent mb-1">Discord AI Agent</h4>
+            <p class="text-[10px] text-terminal-dim uppercase">Agentic AI Project</p>
+        </a>
+    </div>
+</section>
+
+        <section>
+            <h2 class="text-lg font-bold cli-prompt mb-4">ls -a /bin/skills</h2>
+            <div class="flex flex-wrap gap-3">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">Android Studio</span>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-lg font-bold cli-prompt mb-4">find ./projects -type f</h2>
+            <div class="mb-4 flex items-center gap-2 text-sm opacity-80">
+                <span class="text-terminal-accent">debanga@portfolio:~$</span>
+                <span class="typing-cursor w-2 h-4 bg-terminal-accent inline-block"></span>
+            </div>
+
+            <div class="space-y-3">
+                <a href="#" class="cli-box block p-4 group hover:bg-terminal-accent/5 transition-all duration-300">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h4
+                                class="font-bold text-terminal-accent mb-1 group-hover:translate-x-1 transition-transform">
+                                VisionChat AI</h4>
+                            <p class="text-xs text-terminal-dim">Image Recognition ChatBot with TTS</p>
+                        </div>
+                        <span
+                            class="material-symbols-outlined text-terminal-dim group-hover:text-terminal-accent">terminal</span>
+                    </div>
+                </a>
+
+                <a href="#" class="cli-box block p-4 group hover:bg-terminal-accent/5 transition-all duration-300">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h4
+                                class="font-bold text-terminal-accent mb-1 group-hover:translate-x-1 transition-transform">
+                                Discord AI Agent</h4>
+                            <p class="text-xs text-terminal-dim">Agentic AI for community management</p>
+                        </div>
+                        <span
+                            class="material-symbols-outlined text-terminal-dim group-hover:text-terminal-accent">terminal</span>
+                    </div>
+                </a>
+
+                <a href="#" class="cli-box block p-4 group hover:bg-terminal-accent/5 transition-all duration-300">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h4
+                                class="font-bold text-terminal-accent mb-1 group-hover:translate-x-1 transition-transform">
+                                University Network</h4>
+                            <p class="text-xs text-terminal-dim">Cisco Packet Tracer simulation</p>
+                        </div>
+                        <span
+                            class="material-symbols-outlined text-terminal-dim group-hover:text-terminal-accent">terminal</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-lg font-bold cli-prompt mb-4">ssh user@social</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="hub.com/amazingcreationsltd?tab=repositories"
+                    class="cli-box p-4 flex items-center justify-center gap-2 hover:bg-terminal-accent hover:text-terminal-bg transition-colors duration-300 group">
+                    <i class="fa-brands fa-github"></i> <span class="text-xs font-bold">GITHUB</span>
+                </a>
+                <a href="https://www.linkedin.com/in/debanga-dutta-3021281b4/"
+                    class="cli-box p-4 flex items-center justify-center gap-2 hover:bg-terminal-accent hover:text-terminal-bg transition-colors duration-300 group">
+                    <i class="fa-brands fa-linkedin"></i> <span class="text-xs font-bold">LINKEDIN</span>
+                </a>
+                <a href="mailto:debangadutta50@gmail.com"
+                    class="cli-box p-4 flex items-center justify-center gap-2 hover:bg-terminal-accent hover:text-terminal-bg transition-colors duration-300 group">
+                    <i class="fa-solid fa-envelope"></i> <span class="text-xs font-bold">EMAIL</span>
+                </a>
+                <a href="#"
+                    class="cli-box p-4 flex items-center justify-center gap-2 hover:bg-terminal-accent hover:text-terminal-bg transition-colors duration-300 group">
+                    <i class="fa-solid fa-file-pdf"></i> <span class="text-xs font-bold">RESUME</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="border-t border-terminal-border pt-12 text-center space-y-8">
+            <p class="text-terminal-accent text-sm font-bold tracking-widest">-- READY FOR COLLABORATION --</p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <button
+                    class="cli-box px-8 py-3 text-sm font-bold hover:bg-terminal-accent hover:text-terminal-bg transition-all duration-300">
+                    ./contact_me.sh
+                </button>
+                <button
+                    class="cli-box px-8 py-3 text-sm font-bold hover:bg-terminal-accent hover:text-terminal-bg transition-all duration-300">
+                    ./book_meeting.py
+                </button>
+            </div>
+
+            <div class="pt-8 text-[10px] text-terminal-dim uppercase tracking-[0.2em]">
+                © 2024 DEBANGA DUTTA | KERNEL VERSION: 6.8.0-GENERIC
+            </div>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
